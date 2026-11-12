@@ -1,1 +1,2 @@
 # Welcome to the tedo wiki!
+You can start with (installation)[https://github.com/NopeEnemy/tedo/wiki/Installation], then go to the (usage page)[https://github.com/NopeEnemy/tedo/wiki/Usage] to see how tedo can be used. At least you can read the (configuration page)[https://github.com/NopeEnemy/tedo/wiki/Configuration], if you want something to configure.
