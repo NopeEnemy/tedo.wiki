@@ -124,7 +124,14 @@ Complete a task
 
 List all tasks in current profile
 
-**Usage:** `tedo tasks list`
+**Usage:** `tedo tasks list [OPTIONS]`
+
+###### **Options:**
+
+* `-s`, `--sort <SORT>` — Sort tasks by importance/date/time
+* `-r`, `--reverse` — Reverse sort direction
+
+  Default value: `false`
 
 
 
