@@ -20,6 +20,7 @@ This document contains the help content for the `tedo` command-line program.
 * [`tedo profiles set`↴](#tedo-profiles-set)
 * [`tedo profiles remove`↴](#tedo-profiles-remove)
 * [`tedo profiles list`↴](#tedo-profiles-list)
+* [`tedo undo`↴](#tedo-undo)
 
 ## `tedo`
 
@@ -31,6 +32,7 @@ Tedo is a simple terminal TO-DO manager for people who don't like GUIs.
 
 * `tasks` — Actions with tasks
 * `profiles` — Actions with profiles
+* `undo` — Undo the latest change
 
 ###### **Options:**
 
@@ -218,3 +220,11 @@ Remove a profile
 List all profiles
 
 **Usage:** `tedo profiles list`
+
+
+
+## `tedo undo`
+
+Undo the latest change
+
+**Usage:** `tedo undo`
