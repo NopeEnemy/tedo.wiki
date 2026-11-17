@@ -23,3 +23,5 @@ reverse_by_default = [true/false] # Default: false
 ignore_recurrence = [true/false] # Default: false
 
 ignore_expire = [true/false] # Default: false
+
+ignore_case_by_search = [true/false] # Default: false
