@@ -1,3 +1,4 @@
+
 # Command-Line Help for `tedo`
 
 This document contains the help content for the `tedo` command-line program.
@@ -16,6 +17,7 @@ This document contains the help content for the `tedo` command-line program.
 * [`tedo tasks complete-all`↴](#tedo-tasks-complete-all)
 * [`tedo tasks decomplete-all`↴](#tedo-tasks-decomplete-all)
 * [`tedo tasks change-all`↴](#tedo-tasks-change-all)
+* [`tedo tasks search`↴](#tedo-tasks-search)
 * [`tedo profiles`↴](#tedo-profiles)
 * [`tedo profiles set`↴](#tedo-profiles-set)
 * [`tedo profiles remove`↴](#tedo-profiles-remove)
@@ -58,6 +60,7 @@ Actions with tasks
 * `complete-all` — Complete all tasks
 * `decomplete-all` — Decomplete all tasks
 * `change-all` — Reverse importance from all tasks
+* `search` — Search in profiles
 
 
 
@@ -174,6 +177,26 @@ Decomplete all tasks
 Reverse importance from all tasks
 
 **Usage:** `tedo tasks change-all`
+
+
+
+## `tedo tasks search`
+
+Search in profiles
+
+**Usage:** `tedo tasks search [OPTIONS] <TEXT>`
+
+###### **Arguments:**
+
+* `<TEXT>`
+
+###### **Options:**
+
+* `-p`, `--profile <PROFILE>` — Profiles for search. It can be used multiple times, for example: tedo tasks search --profile Tasks --profile Ideas TEXT
+* `-i`, `--ignore-case <IGNORE_CASE>` — Ignore case by searching. Default can be set in the config file
+
+  Possible values: `true`, `false`
+
 
 
 
